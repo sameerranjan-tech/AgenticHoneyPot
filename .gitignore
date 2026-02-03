@@ -1,0 +1,49 @@
+Alright, here's a `.gitignore` template for a JavaScript project:
+
+```
+# Node
+node_modules/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Builds
+dist/
+build/
+
+# IDE/Editor
+.vscode/
+*.code-workspace
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS-specific
+.DS_Store
+
+# Package managers
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Coverage
+coverage/
+
+# Temporary files
+*.tmp
+*.temp
+```
+
+This covers a lot of the usual suspects like `node_modules`, build directories, editor configurations, and various lock files.  Remember to adjust it based on your project's specific needs!
